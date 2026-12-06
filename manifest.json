@@ -1,1 +1,1 @@
-{"authors":[{"name":"大白"}],"description":"翻译整个 Discord：服务器名、频道名、用户名等界面文字和所有聊天消息自动翻成中文；输入框带「译」按钮。免费接口，无需 API Key。","main":"index.js","name":"MoeTranslator","vendetta":{"icon":"LanguageIcon"},"hash":"6a551cf5e5bc3dcd2dcd5636c53cb646a2bcff41b5f7ec2962703b751b22b576"}
+{"authors":[{"name":"大白"}],"description":"翻译整个 Discord：服务器名、频道名、用户名等界面文字和所有聊天消息自动翻成中文；输入框带「译」按钮。免费接口，无需 API Key。","main":"index.js","name":"MoeTranslator","vendetta":{"icon":"LanguageIcon"},"hash":"777bf07debadacfffd60f8828b73d2ad97e1aa8368edd4d9fccdee23ad678f7b"}
