@@ -1,1 +1,1 @@
-{"authors":[{"name":"大白"}],"description":"长按消息翻译成中文；输入框上方有「译」按钮，把要发的内容中英互译后替换。免费接口，无需 API Key。","main":"index.js","name":"MoeTranslator","vendetta":{"icon":"LanguageIcon"},"hash":"08d93e4c907bf1302aeb2963af4cb4e5c40e3f7150ff1c7703d896fa22bfd970"}
+{"authors":[{"name":"大白"}],"description":"长按消息翻译成中文；输入框上方有「译」按钮，把要发的内容中英互译后替换。免费接口，无需 API Key。","main":"index.js","name":"MoeTranslator","vendetta":{"icon":"LanguageIcon"},"hash":"ba18b860a7219acd6f3115e7a7852c92aed8a58f93492e96802d4d5100705ba0"}
